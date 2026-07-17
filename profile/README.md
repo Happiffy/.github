@@ -53,4 +53,4 @@ Each repository is independently versioned and deployed. Before opening a change
 - Michella Arlene Wijaya Radika: Product Developer
 - Stanley Nathanael Wijaya: Product Developer
 
-Happify: Detect, Support, Grow Together!
+<b>Happify: Detect, Support, Grow Together!</b>
