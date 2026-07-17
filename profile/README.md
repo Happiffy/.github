@@ -46,3 +46,11 @@ PostgreSQL   Firebase   Happify AI
 ## Contributing
 
 Each repository is independently versioned and deployed. Before opening a change, review the repository README, keep secrets out of source control, and run the documented quality checks.
+
+## Team Members
+- Andrian Pratama: Full Stack Developer
+- Khalisa Amanda Sifa Ghaizani: IoT Engineer
+- Michella Arlene Wijaya Radika: Product Developer
+- Stanley Nathanael Wijaya: Product Developer
+
+Happify: Detect, Support, Grow Together!
